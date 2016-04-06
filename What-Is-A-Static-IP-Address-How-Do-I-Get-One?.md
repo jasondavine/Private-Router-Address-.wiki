@@ -1,7 +1,9 @@
 The 192.168.1.1 IP address is referred as private IP address and it is used by router manufacturers as default IP address extremely. Users may also face troubles as it is utilized in many router brands. This is the main reason for the connection of matching network when multiple routers are come from similar manufacturers. If you want to stay away from the conflicts while browsing on the internet, you need to take some effective steps for it. If you purchase a good router with 192.168.1.1 IP address, you can avoid these troubles in high range. It is really important that you want to make a deep research on several routers as you can select the best one as per your needs and budget. 
 
 •	When a router is united with DHCP client server, it simplifies the IP assignment task without the need of human intervention.
+
 •	In this case, each and every router will be assigned with unique IP address and so it eliminates the occurrences of computers using same IP address. 
+
 •	You can stay away from clashes of same IP address due to this effective feature.
 
 ![](http://www.ipaddressdefinition.com/wp-content/uploads/2016/03/192.168.1.1.png)
